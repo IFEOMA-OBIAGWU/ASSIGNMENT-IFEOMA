@@ -1,0 +1,8 @@
+__pycache__/
+.pyinstaller-build/
+.build/
+.rendered_docs/
+build/
+*.spec
+results.csv
+class_summary.txt
